@@ -41,7 +41,15 @@ export class ExperiencesComponent {
 
   awards: Award[] = [
     {
-      title: 'Blackbaud Off The Grid - "Best use of Microsoft Power Platform"',
+      title: 'Blackbaud - "Always aiming higher"',
+      date: 'June 2026',
+    },
+    {
+      title: 'Blackbaud - Datacenter migration deadline award',
+      date: 'October 2026',
+    },
+    {
+      title: 'Blackbaud Off The Grid hackathon - "Best Use of Microsoft Power Platform"',
       date: 'August 2021',
     },
   ];
@@ -49,16 +57,20 @@ export class ExperiencesComponent {
   careers: Experience[] = [
     {
       title: 'Blackbaud',
-      subtitle: 'Charleston, SC (Remote)',
+      subtitle: 'Remote',
       period: 'Dec 2020 - Present',
       role: 'Senior Software Engineer',
       description:
-        'Leading enterprise-scale cloud migrations and automation initiatives for multi-tenant SaaS products serving 6,000+ customers.',
+        'Cloud software for nonprofits. Led a product migration from a private datacenter to Azure and built the automation that moved thousands of customer sites.',
       highlights: [
-        'Led cloud migrations of Gen7, CRM/BBIS, and BBNC applications from private datacenters to Azure with zero data loss',
-        'Architected PowerShell-based Azure Runbooks and reusable cmdlet libraries for tenant lifecycle operations',
-        'Drove platform security hardening including certificate rotation to Azure Key Vault and HTTPS-only enforcement',
-        'Leading Oracle Forms migration and Researchpoint import modernization',
+        'Led a product migration to Azure: took over a stalled datacenter exit, re-planned it and coordinated about 25 people across five teams and two vendors. Seven production databases of 1 to 11 TB each and about 200 customers cut over in one 8-hour window',
+        'Technical lead for an Oracle Forms 6i to 14c upgrade: built the new WebLogic environments, converted the forms and ran the cutover',
+        'Designed and built a relocation data service in C# / .NET 8 on Azure Cosmos DB with an Angular planning app; more than 3,000 customer sites were relocated through it',
+        'Main developer of the relocation automation (PowerShell, Azure Automation) that moved more than 4,500 customer sites for three products out of five private datacenters',
+        'Primary engineer on more than 30 overnight production waves covering over 650 customer sites',
+        'Built a new US Azure production site in six weeks with several engineers; it became the default site for new US customers',
+        'Security and compliance: outbound traffic inspection, central logging and automated customer-to-server mapping in ServiceNow for four products',
+        'Interview panel member for more than 50 interviews, mentor to new senior engineers, and member of the company AI Champions group',
       ],
       link: 'https://www.blackbaud.com/',
       linkText: 'blackbaud.com',
@@ -69,14 +81,15 @@ export class ExperiencesComponent {
       period: 'Jan 2019 - Dec 2025',
       role: 'Director of Technology',
       description:
-        'Architected and led development of an AI-powered parent coaching platform serving 1,000+ users, securing $2M+ in NSF funding.',
+        "Parent-coaching app for children's social and emotional skills. Built the mobile app, backend services and AI assistant, and led the developers. The app is rated 4.8 on the App Store.",
       highlights: [
-        'Architected agentic AI infrastructure using OpenAI APIs with agent-to-agent decision-making systems',
-        'Designed cloud-native microservices platform with 5+ TypeScript services on Azure App Services',
-        'Built cross-platform mobile app using NativeScript with automated iOS/Android deployments via Fastlane',
-        'Architected secure Azure infrastructure spanning App Services, PostgreSQL, Cosmos DB, and Functions',
-        'Led PHP-to-TypeScript backend migration for HeyKiddo Huddle LMS',
-        'Secured 3x NSF funding totaling $2M+ through technical product innovation',
+        'Built the product end to end: an iOS and Android app (NativeScript, Angular, TypeScript), five containerised backend services, an admin portal and eleven scheduled Azure Functions',
+        'Built the AI coaching assistant on the OpenAI API with a real-time streaming service, saved conversations, AI-generated insights and AI search',
+        'Split a single backend into separate services, then led their rewrite in TypeScript with OpenAPI documentation and automated tests',
+        'Designed, provisioned and ran the Azure platform: App Service containers behind Front Door with a web application firewall, private endpoints, Key Vault, Cosmos DB replicated across two regions, and PostgreSQL',
+        'Shipped subscriptions on four payment providers (Stripe, Apple, Google Play, RevenueCat) with web checkout, free trials and coupon codes',
+        'Led the developers: owned the backlog, reviewed 341 pull requests from 12 developers, and ran testing, beta and app-store releases',
+        'Built every prototype behind three National Science Foundation grants totalling more than $2M, and co-wrote their technical sections',
       ],
       link: 'https://hey-kiddo.com',
       linkText: 'hey-kiddo.com',
@@ -87,13 +100,13 @@ export class ExperiencesComponent {
       period: 'May 2015 - Dec 2020',
       role: 'Software Engineer',
       description:
-        'Developed full-stack features for enterprise document management applications across IBM i and Windows platforms.',
+        'Document management on IBM i (AS/400), used by over 1,000 customers in health care, transportation and finance.',
       highlights: [
-        'Developed full-stack features for OneLook using Ext JS, PHP, and Java with REST and WebSocket protocols',
-        'Built Java utilities for automated document processing including TIFF-to-PNG conversion and PII redaction',
-        'Integrated Topaz signature pad hardware with court document workflows',
-        'Developed Chrome extension for automated web scraping and data injection',
-        'Initiated Azure cloud migration project leveraging AI Document Intelligence',
+        'Worked across the whole stack: RPG, SQL and CL programs on the host, Java services, and Ext JS web and mobile front ends',
+        'Wrote about 25 Java document-processing utilities: TIFF, PDF and PDF/A conversion, OCR, merging, Office-to-PDF, and redaction of Social Security and card numbers',
+        'Built real-time links between browser and host with WebSocket servers in Java, plus a Chrome extension, camera capture and signature-pad capture for court document intake',
+        'Built a proof of concept for an Azure-hosted version of the product, with trial conversions of document archives of up to 70 GB',
+        'Mentored several interns',
       ],
       link: 'https://realvisionsoftware.com',
       linkText: 'realvisionsoftware.com',
